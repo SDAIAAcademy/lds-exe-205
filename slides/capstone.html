@@ -1,0 +1,139 @@
+<section class="slide title" id="title" data-auto="title">
+  <aside class="notes"><p>اليوم للمشاركين: اقصر كلامك على الإحاطة والختام. قبل البداية تأكد من ترتيب المناقشات، ومن أن أمر <code>run_tests.py</code> يعمل على جهاز اللجنة، ومن أن كل مشارك شارك مجلده مع المقيِّمين.</p><p>قبل هذا العرض ساعة التقييم (مراجعة البنود المراقبة، 60 دقيقة، خارج دقائق المشروع). دقائق المشروع 300: الإحاطة وسلم التقدير 15، والتحضير الأخير مع إعادة الاختبار 60، والمناقشات 200، ومراجعة اللجنة وما بعد المقرر 25.</p></aside>
+</section>
+
+<section class="slide" id="agenda" data-label="الجدول">
+  <div class="kicker">يوم المشروع</div>
+  <h2>كيف يسير اليوم</h2>
+  <div class="agenda">
+    <div class="item"><div><b>مراجعة البنود المراقبة</b><small>التقييم الفردي، دون ذكاء اصطناعي، قبل الإحاطة</small></div></div>
+    <div class="item now"><div><b>الإحاطة وسلم التقدير</b><small>مراجعة المحاكاة، والمدخلات الجديدة، والسلم، والصيغة</small></div></div>
+    <div class="item"><div><b>التحضير الأخير</b><small>إعادة الاختبار على الإصدار الجديد، وتحديث التقرير والتوصية</small></div></div>
+    <div class="item"><div><b>المناقشات</b><small>عشرة مشاركين على الأكثر لكل لجنة</small></div></div>
+    <div class="item"><div><b>مراجعة اللجنة وما بعد المقرر</b><small>ما أظهرته المناقشات، ومهمة المتابعة</small></div></div>
+  </div>
+  <aside class="notes"><p>الدقائق: الإحاطة 15، والتحضير الأخير 60، والمناقشات 200 (20 دقيقة لكل مشارك)، والمراجعة وما بعد المقرر 25. الاستراحات ليست شرائح: اضغط B حين تحتاجها القاعة، ووقتها خارج الدقائق الثلاثمائة.</p></aside>
+</section>
+
+<section class="slide" id="debrief-3-4" data-label="مراجعة المحاكاة" data-lo="LO4">
+  <div class="kicker">ما أظهرته المحاكاة</div>
+  <h2>لا نتيجة واحدة صحيحة؛ المحضر يُقرأ بالتفويض والأسباب</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>ما أحسنته الفرق</h4><p class="small mb0">سماع موقف المورِّد قبل التنازل، وقراءة النص المتفق عليه بصوت عالٍ.</p></div>
+    <div class="card c-coral"><h4>ما تكرر</h4><p class="small mb0">ربط قضية أولويتها 1 بقضية أدنى، وتنازلات بلا سبب مكتوب.</p></div>
+    <div class="card c-purple"><h4>ما يُكتب</h4><p class="small mb0">«يحتاج اعتمادًا» لكل ما خارج التفويض، دون اتفاق.</p></div>
+  </div>
+  <aside class="notes"><p>خمس دقائق من الإحاطة. عدّل البطاقات بما رأيته فعلًا في محاضر أمس. الموجزات الثلاثة في <code>labs/solutions/vendor_briefs.md</code>: قل لكل فريق أي موجز واجه، وما الذي كان المورِّد مستعدًا لقبوله. سلم تقدير المحضر (15%) منفصل عن سلم اليوم.</p></aside>
+</section>
+
+<section class="slide" id="new-inputs" data-label="المدخلات الجديدة" data-lo="LO5 LO2">
+  <div class="kicker">المدخلات الجديدة</div>
+  <h2>ملفان جديدان من المورِّد، يدخلان تقريرك وتوصيتك قبل المناقشة</h2>
+  <div class="cols cols-2">
+    <div class="card c-amber"><h4>إشعار تغيير</h4><p class="small mb0"><code>capstone/change_notice_washeej.txt</code>: إصدار جديد من الخدمة، ومعه سجل تشغيله على مجموعة الهيئة المختومة.</p></div>
+    <div class="card c-navy"><h4>العرض المالي النهائي</h4><p class="small mb0"><code>capstone/final_bid_washeej.txt</code>: عرض وشيج في المرحلة الثانية.</p></div>
+  </div>
+  <pre class="code mt" data-file="الطرفية"><code>uv run labs/testing/run_tests.py a2 --recorded</code></pre>
+  <aside class="notes"><p>اقرأ الإصدار الجديد بالبوابات نفسها التي صدرت بها الكراسة، واقرأ العرض النهائي بقواعد الهيئة والنظام. لا تعلق على ما سيجده المشاركون: هذا ما يُقيَّم. الملفان «مقيد»، فلا يدخلان أي أداة توليدية، ولو كانت الحزمة نفسها تُكتب بمساعدة أداة. سجل الإصدار الجديد مسجَّل كتبه المقرر بسيناريو، لا مخرجات نموذج.</p></aside>
+</section>
+
+<section class="slide" id="rubric" data-label="سلم التقدير">
+  <div class="kicker">كيف تُقيَّم الحزمة والمناقشة</div>
+  <h2>سلم التقدير (35% من درجة المقرر)</h2>
+  <div class="bars">
+    <div class="row"><span>تقرير التقييم مع إعادة الاختبار وفجوة اللغة</span><div class="bar c-teal" style="--w:100%"></div><span class="val">25</span></div>
+    <div class="row"><span>التوصية بالترسية وفق النظام وقواعد الهيئة</span><div class="bar c-cyan" style="--w:100%"></div><span class="val">25</span></div>
+    <div class="row"><span>التتبع في الكراسة</span><div class="bar c-coral" style="--w:80%"></div><span class="val">20</span></div>
+    <div class="row"><span>المناقشة وشرح الحالة المعادة</span><div class="bar c-purple" style="--w:80%"></div><span class="val">20</span></div>
+    <div class="row"><span>حزمة تُعتمد كما هي، ولا مقيد في أداة</span><div class="bar c-amber" style="--w:40%"></div><span class="val">10</span></div>
+  </div>
+  <div class="callout tip mt"><b>شرط النجاح:</b> 60% على الأقل في الحزمة والتقرير، تُحسب على البنود الأربعة غير المناقشة (48 من 80).</div>
+  <aside class="notes"><p>اشرح كل بند بمثال للدرجة الكاملة، دون أن تذكر ما في الملفين الجديدين. التتبع: كل متطلب له أصل في المشكلة، وكل شرط له فجوة أو نتيجة يعالجها. التوصية: المبلغ المعتمد، وفصل الصلاحيات، وما يجوز التفاوض عليه. سجل المفاوضة ونتاجات المختبرات تُقيَّم منفصلة ولا تدخل هنا.</p></aside>
+</section>
+
+<section class="slide" id="format" data-label="الصيغة">
+  <div class="kicker">الصيغة</div>
+  <h2>8 دقائق للعرض، و10 للأسئلة، ودقيقتان للتبديل</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>1 · العرض</h4><p class="small mb0">المشكلة والمتطلبات، ونتيجة الاختبار وإعادته، والتوصية وأساسها.</p></div>
+    <div class="card c-cyan"><h4>2 · الحالة المعادة</h4><p class="small mb0">يختار المقيِّم حالة ويعيد تشغيلها أمامك، وتشرح نتيجتها وقاعدتها وأثرها.</p></div>
+    <div class="card c-coral"><h4>3 · الأسئلة</h4><p class="small mb0">عن الأدلة، والشروط، وحدود ما يجوز للجنة.</p></div>
+  </div>
+  <pre class="code mt" data-file="الطرفية"><code>uv run labs/testing/run_tests.py a2 --recorded --case T07</code></pre>
+  <aside class="notes"><p>الحالة في الأمر مثال للصيغة فقط: المقيِّم يختار حالة مختلفة لكل مشارك، ويسجلها في ورقة التقدير. لا يُستعمل مساعد في المناقشة: المشارك يدافع عن الحزمة بنفسه.</p></aside>
+</section>
+
+<section class="slide" id="committee" data-label="اللجنة" data-lo="LO5">
+  <div class="kicker">لجنة المنافسات التجريبية</div>
+  <h2>اللجنة توصي، وصاحب صلاحية البت ليس عضوًا فيها</h2>
+  <table class="t small">
+    <tr><th>الدور</th><th>من يؤديه</th></tr>
+    <tr><td>رئيس اللجنة</td><td>مدرّب</td></tr>
+    <tr><td>عضوان مقيِّمان</td><td>مدرّب ومقيِّم ثانٍ</td></tr>
+    <tr><td>أمين اللجنة والمؤقت</td><td>مشارك يتبدل بعد كل مناقشة</td></tr>
+    <tr><td>صاحب صلاحية البت</td><td>خارج اللجنة: تُرفع إليه التوصية</td></tr>
+  </table>
+  <aside class="notes"><p>إذا زاد المشاركون على عشرة، تعمل لجنة ثانية موازية بالسلم نفسه، ويُراجع رئيسا اللجنتين عينة من التقديرات معًا. المشارك الذي يؤدي دور الأمين لا يقدّر زميله.</p></aside>
+</section>
+
+<section class="slide order" id="running-order" data-label="ترتيب المناقشات">
+  <div class="kicker">ترتيب المناقشات</div>
+  <h2>من يناقَش ومتى</h2>
+  <table class="t small">
+    <tr><th>#</th><th>المشارك</th><th>الحالة المعادة</th></tr>
+    <tr><td>1</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>2</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>3</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>4</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>5</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>6</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>7</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>8</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>9</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+    <tr><td>10</td><td><input placeholder="الاسم"></td><td><input placeholder="T.."></td></tr>
+  </table>
+  <aside class="notes"><p>عشر مناقشات × 20 دقيقة = 200 دقيقة. الحقول قابلة للتحرير ولا تُحفظ، فاحتفظ بالقائمة في ورقة التقدير.</p></aside>
+</section>
+
+<section class="slide dark" id="final-prep" data-label="التحضير الأخير">
+  <div class="kicker">قبل أول مناقشة</div>
+  <h1>التحضير الأخير · 60 د</h1>
+  <div class="timer" data-minutes="60"></div>
+  <p class="lead">أعد الاختبار على الإصدار الجديد، واقرأ العرض النهائي، وحدّث التقرير والتوصية، وتدرّب مرة.</p>
+  <aside class="notes"><p>اضغط T لتشغيل المؤقت. تجوّل وأجب عن أسئلة الإجراء فقط (كيف يُشغَّل الأمر، أين الملف)، لا عن أسئلة الحكم. ذكّر بأن الملفين الجديدين «مقيد».</p></aside>
+</section>
+
+<section class="slide dark presenting" id="now-presenting" data-label="يناقَش الآن">
+  <div class="kicker center">يناقَش الآن</div>
+  <div class="center"><input placeholder="المشارك · الحالة المعادة"></div>
+  <aside class="notes"><p>اكتب اسم المشارك واضغط T لتشغيل مؤقت 18 دقيقة: 8 للعرض و10 للأسئلة، ثم دقيقتان للتبديل. أعد استعمال هذه الشريحة لكل مشارك. مفتاح المقيِّمين في <code>labs/solutions/capstone_key.md</code>.</p></aside>
+</section>
+
+<section class="slide" id="review" data-label="مراجعة اللجنة">
+  <div class="kicker">مراجعة اللجنة</div>
+  <h2>ما أظهرته المناقشات</h2>
+  <div class="cols cols-3">
+    <div class="card c-teal"><h4>أقوى الأنماط</h4><p class="small mb0">ما أحسنته عدة حزم.</p></div>
+    <div class="card c-coral"><h4>الفجوات الشائعة</h4><p class="small mb0">ما ستصلحه معظم الحزم تاليًا.</p></div>
+    <div class="card c-purple"><h4>مفاجأة واحدة</h4><p class="small mb0">ما لم يتوقعه أحد.</p></div>
+  </div>
+  <aside class="notes"><p>املأها من ملاحظات التقدير في آخر استراحة. سمِّ المشاركين عند ذكر نقاط القوة، ولا تسمِّهم عند ذكر الفجوات. الآن يجوز أن تعرض ما في مفتاح المقيِّمين.</p></aside>
+</section>
+
+<section class="slide" id="what-next" data-label="بعد المقرر">
+  <div class="kicker">بعد المقرر</div>
+  <h2>مهمة المتابعة: عقد واحد من جهتك بقائمة التحقق</h2>
+  <ul class="bullets">
+    <li><b>خلال 30 يومًا، 90 دقيقة:</b> افحص عقد ذكاء اصطناعي قائمًا في جهتك بالبنود C01 إلى C14، وسلّم جدولًا من صفحة: رقم المادة، والحكم، والإجراء</li>
+    <li><b>دون ذكاء اصطناعي:</b> العقد «مقيد»، فلا يدخل نصه أي أداة، ولا يُنقل نصه إلى الجدول</li>
+    <li><b>مقررات مجاورة:</b> اقتصاديات الذكاء الاصطناعي والتكلفة لكل نتيجة في <span dir="ltr" style="white-space:nowrap">LDS-EXE-202</span>، والتراخيص وسلسلة الإمداد والإيقاف في <span dir="ltr" style="white-space:nowrap">LDS-AIG-203</span></li>
+  </ul>
+  <aside class="notes"><p>مهمة المتابعة جزء من الدراسة الذاتية الموجهة (90 دقيقة من 180). ذكّر بأن الشهادة إتمام مع عمل مقيَّم.</p></aside>
+</section>
+
+<section class="slide dark" id="thanks" data-label="شكرًا">
+  <div class="kicker">أكاديمية سدايا</div>
+  <h1>شكرًا</h1>
+  <p class="lead">شراء الذكاء الاصطناعي: المشتريات والتقييم والعقود</p>
+  <aside class="notes"><p>اشكر من أدوا دور المورِّد والمقيِّمين، واجمع ورقات التقدير قبل مغادرة القاعة.</p></aside>
+</section>

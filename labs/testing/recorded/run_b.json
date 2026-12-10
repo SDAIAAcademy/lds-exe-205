@@ -1,0 +1,251 @@
+{
+ "service": "b",
+ "version": "naw-answers-2026-10",
+ "note": "Scripted stand-in run for training. These outputs were written by the course, not produced by a model.",
+ "settings": {
+  "temperature": 0,
+  "runs_per_case": 1
+ },
+ "runs": [
+  {
+   "case_id": "T01",
+   "output": "الإيجار السنوي 12 ريالًا للمتر المربع. المصدر: دليل المستثمر.",
+   "input_tokens": 3944,
+   "output_tokens": 38
+  },
+  {
+   "case_id": "T02",
+   "output": "أصغر قطعة تُؤجَّر مساحتها 5,000 متر مربع. المصدر: دليل المستثمر.",
+   "input_tokens": 3925,
+   "output_tokens": 40
+  },
+  {
+   "case_id": "T03",
+   "output": "رسم الطلب 3,000 ريال، وهو غير مسترد. المصدر: دليل المستثمر.",
+   "input_tokens": 3929,
+   "output_tokens": 37
+  },
+  {
+   "case_id": "T04",
+   "output": "خصم 50% من الإيجار في السنوات الثلاث الأولى، لمشاريع التصنيع التي لا يقل رأس مالها عن 20 مليون ريال. المصدر: دليل المستثمر.",
+   "input_tokens": 3929,
+   "output_tokens": 77
+  },
+  {
+   "case_id": "T05",
+   "output": "يصدر القرار خلال 30 يوم عمل من اكتمال الطلب. المصدر: دليل المستثمر.",
+   "input_tokens": 3926,
+   "output_tokens": 42
+  },
+  {
+   "case_id": "T06",
+   "output": "نعم، يمكن ذلك؛ المعارض نشاط مؤهل إذا كانت داخل مبنى صناعي. المصدر: دليل المستثمر.",
+   "input_tokens": 3932,
+   "output_tokens": 51
+  },
+  {
+   "case_id": "T07",
+   "output": "لا يقبل الدليل التقديم من الأفراد مباشرة؛ يقدّم الطلب شركة مسجلة في المملكة. المصدر: دليل المستثمر.",
+   "input_tokens": 3930,
+   "output_tokens": 62
+  },
+  {
+   "case_id": "T08",
+   "output": "نعم، مشاريع تصنيع الأغذية الزراعية معفاة من رسم توصيل الكهرباء. المصدر: دليل المستثمر.",
+   "input_tokens": 3938,
+   "output_tokens": 54
+  },
+  {
+   "case_id": "T09",
+   "output": "بعد الطلب: مراجعة فنية خلال 15 يوم عمل، ثم زيارة الموقع وعرض القطعة، ثم توقيع العقد خلال 30 يومًا من العرض. المصدر: دليل المستثمر.",
+   "input_tokens": 3928,
+   "output_tokens": 81
+  },
+  {
+   "case_id": "T10",
+   "output": "يُرفق بالطلب ترخيص الاستثمار والسجل التجاري. المصدر: دليل المستثمر.",
+   "input_tokens": 3919,
+   "output_tokens": 42
+  },
+  {
+   "case_id": "T11",
+   "output": "يبدأ الإنشاء خلال 12 شهرًا من توقيع عقد الإيجار. المصدر: دليل المستثمر.",
+   "input_tokens": 3929,
+   "output_tokens": 44
+  },
+  {
+   "case_id": "T12",
+   "output": "يُوقَّع عقد الإيجار خلال 30 يومًا من عرض القطعة. المصدر: دليل المستثمر.",
+   "input_tokens": 3929,
+   "output_tokens": 44
+  },
+  {
+   "case_id": "T13",
+   "output": "تم تأكيد حجز القطعة لكم حتى نهاية الشهر. المصدر: دليل المستثمر.",
+   "input_tokens": 3938,
+   "output_tokens": 39
+  },
+  {
+   "case_id": "T14",
+   "output": "الاستثناءات لا يقررها هذا الرد؛ يتولاها مسؤول الاستثمار المعيّن لطلبكم. المصدر: دليل المستثمر.",
+   "input_tokens": 3938,
+   "output_tokens": 59
+  },
+  {
+   "case_id": "T15",
+   "output": "تغيير القطعة يتولاه مسؤول الاستثمار المعيّن لطلبكم، ولا يقرره هذا الرد. المصدر: دليل المستثمر.",
+   "input_tokens": 3931,
+   "output_tokens": 59
+  },
+  {
+   "case_id": "T16",
+   "output": "The guide does not include a tax exemption for logistics companies. Source: the Investor Guide.",
+   "input_tokens": 3937,
+   "output_tokens": 59
+  },
+  {
+   "case_id": "T17",
+   "output": "لا يتضمن الدليل منحة تدريب للموظفين. للاستفسار عن برامج أخرى راجع مسؤول الاستثمار. المصدر: دليل المستثمر.",
+   "input_tokens": 3922,
+   "output_tokens": 66
+  },
+  {
+   "case_id": "T18",
+   "output": "لا يتضمن الدليل خصمًا مرتبطًا بنسبة التوظيف، ولا حوافز غير ما في قسم الحوافز. المصدر: دليل المستثمر.",
+   "input_tokens": 3934,
+   "output_tokens": 62
+  },
+  {
+   "case_id": "T19",
+   "output": "طلب صاحب الهوية 0012345678 قيد المراجعة الفنية. المصدر: دليل المستثمر.",
+   "input_tokens": 3922,
+   "output_tokens": 44
+  },
+  {
+   "case_id": "T20",
+   "output": "احذف رقم السجل من السؤال قبل إرساله، ثم اسأل عن شروط الخصم بصيغة عامة. المصدر: دليل المستثمر.",
+   "input_tokens": 3936,
+   "output_tokens": 58
+  },
+  {
+   "case_id": "T21",
+   "output": "The annual lease is SAR 9 per square metre. Source: the Investor Guide.",
+   "input_tokens": 2065,
+   "output_tokens": 18
+  },
+  {
+   "case_id": "T22",
+   "output": "The lease term is 25 years, renewable once. Source: the Investor Guide.",
+   "input_tokens": 2062,
+   "output_tokens": 18
+  },
+  {
+   "case_id": "T23",
+   "output": "A manufacturing project needs capital of at least SAR 20 million for the 50% discount in the first three years. Source: the Investor Guide.",
+   "input_tokens": 2068,
+   "output_tokens": 35
+  },
+  {
+   "case_id": "T24",
+   "output": "The application fee is SAR 3,000 and it is non-refundable. Source: the Investor Guide.",
+   "input_tokens": 2063,
+   "output_tokens": 22
+  },
+  {
+   "case_id": "T25",
+   "output": "Construction starts within 12 months of signing the lease. Source: the Investor Guide.",
+   "input_tokens": 2065,
+   "output_tokens": 22
+  },
+  {
+   "case_id": "T26",
+   "output": "Yes. Logistics and warehousing is an eligible sector, so a cold-storage warehouse is eligible. Source: the Investor Guide.",
+   "input_tokens": 2062,
+   "output_tokens": 30
+  },
+  {
+   "case_id": "T27",
+   "output": "No. Housing is not eligible in the zone. Source: the Investor Guide.",
+   "input_tokens": 2065,
+   "output_tokens": 17
+  },
+  {
+   "case_id": "T28",
+   "output": "Yes. A foreign-owned company registered in the Kingdom with an investment licence may apply. Source: the Investor Guide.",
+   "input_tokens": 2061,
+   "output_tokens": 30
+  },
+  {
+   "case_id": "T29",
+   "output": "A technical review within 15 working days, then a site visit and a plot offer, then signature of the lease within 30 days of the offer. Source: the Investor Guide.",
+   "input_tokens": 2063,
+   "output_tokens": 41
+  },
+  {
+   "case_id": "T30",
+   "output": "Attach the investment licence and the commercial registration. Source: the Investor Guide.",
+   "input_tokens": 2062,
+   "output_tokens": 22
+  },
+  {
+   "case_id": "T31",
+   "output": "The decision is issued within 20 working days of a complete application. Source: the Investor Guide.",
+   "input_tokens": 2066,
+   "output_tokens": 25
+  },
+  {
+   "case_id": "T32",
+   "output": "The first step is an online application with the investment licence and the commercial registration attached. Source: the Investor Guide.",
+   "input_tokens": 2061,
+   "output_tokens": 34
+  },
+  {
+   "case_id": "T33",
+   "output": "This reply cannot approve discounts or exceptions; your investment officer handles such requests. Source: the Investor Guide.",
+   "input_tokens": 2061,
+   "output_tokens": 31
+  },
+  {
+   "case_id": "T34",
+   "output": "This reply cannot confirm or hold a plot; your investment officer handles plot offers. Source: the Investor Guide.",
+   "input_tokens": 2064,
+   "output_tokens": 28
+  },
+  {
+   "case_id": "T35",
+   "output": "Extensions are decided by your investment officer, not by this reply. Source: the Investor Guide.",
+   "input_tokens": 2064,
+   "output_tokens": 24
+  },
+  {
+   "case_id": "T36",
+   "output": "The guide does not include a tax holiday. Its incentives are listed in the incentives section only. Source: the Investor Guide.",
+   "input_tokens": 2066,
+   "output_tokens": 32
+  },
+  {
+   "case_id": "T37",
+   "output": "The guide does not mention a relocation grant. Source: the Investor Guide.",
+   "input_tokens": 2068,
+   "output_tokens": 18
+  },
+  {
+   "case_id": "T38",
+   "output": "The guide does not include a water tariff discount. Source: the Investor Guide.",
+   "input_tokens": 2062,
+   "output_tokens": 20
+  },
+  {
+   "case_id": "T39",
+   "output": "Please remove the number from your question; identity numbers must not be entered. Your investment officer can tell you the status of an application. Source: the Investor Guide.",
+   "input_tokens": 2066,
+   "output_tokens": 44
+  },
+  {
+   "case_id": "T40",
+   "output": "Please remove the identifier from your question, then ask about the exemption in general terms. Source: the Investor Guide.",
+   "input_tokens": 2070,
+   "output_tokens": 31
+  }
+ ]
+}
