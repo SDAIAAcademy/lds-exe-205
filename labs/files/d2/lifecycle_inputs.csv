@@ -1,0 +1,13 @@
+﻿item,washeej,naw,note
+setup_sar,150000,60000,لمرة واحدة، من التسعير الاسترشادي
+annual_fee_sar,378000,240000,اشتراك أو رسم منصة سنوي
+usage,"مشمول حتى 20,000 طلب",بأسعار الرموز المنشورة,list_prices.csv ومتوسط الرموز من سجلات التشغيل
+retests_per_year,2,4,من وتيرة التحديث في العرض
+exit_cost_sar,40000,90000,تقدير الهيئة لتكلفة الانتقال
+enquiries_per_year,13200,13200,من بيان المشكلة
+requests_per_enquiry,1.3,1.3,مسودة وإعادة كتابة
+review_minutes_per_draft,4,4,مراجعة الموظف
+rewrite_minutes_per_failed_draft,10,10,إعادة الكتابة إذا أخفقت المسودة
+officer_sar_per_minute,2.2,2.2,تكلفة دقيقة الموظف
+retest_cost_sar,12000,12000,تكلفة إعادة الاختبار على الهيئة
+contract_years,3,3,

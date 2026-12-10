@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 2.1 · تشغيل المجموعة على نموذجين · شراء الذكاء الاصطناعي: المشتريات والتقييم والعقود</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D2_1_run_tests.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day2.html#lab-2-1">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 2.1</span>
+<h1>تشغيل المجموعة على نموذجين</h1>
+<p>تتحقق من ختم المجموعة، وتشغّل الحالات الأربعين على نموذجين مستضافين أو على السجل المسجَّل، وتدقق يدويًا ثماني حالات من التصحيح الآلي، وتكتب سجل التشغيل</p>
+<div class="meta"><span>45 دقيقة</span><span>اليوم 2</span><span>الجلسة 1: اختبار خدمة لا ترى داخلها</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="2.1">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>سجلا تشغيل للخدمتين أ (وشيج) وب (نوء) على المجموعة المختومة، كل حالة بإجابتها وحكمها وتكلفتها ومصدرها.</li>
+      <li>تدقيق يدوي لثماني حالات من التصحيح الآلي بقواعد النجاح.</li>
+      <li>سجل تشغيل يسمح لأي مقيِّم أن يعيد أي حالة: الإعدادات والإصدار والتاريخ ومن شغّل.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <div class="files">
+    <a href="files/d2/test_set_reference.csv" target="_blank"><b>d2/test_set_reference.csv</b><span>المجموعة المختومة: 40 حالة (عام)</span></a>
+    <a href="files/d2/test_set_seal.txt" target="_blank"><b>d2/test_set_seal.txt</b><span>بصمة المجموعة</span></a>
+    <a href="files/d2/test_key_reference.csv" target="_blank"><b>d2/test_key_reference.csv</b><span>مفتاح التصحيح (مقيد)</span></a>
+    <a href="files/d1/pass_rules.txt" target="_blank"><b>d1/pass_rules.txt</b><span>قواعد النجاح والإخفاق</span></a>
+    <a href="testing/.env.example" target="_blank"><b>testing/.env.example</b><span>متغيرات البيئة للنموذجين</span></a>
+  </div>
+  <p class="small">الطرفية و<code>uv</code>، وحساب لدى مزود نماذج مستضافة مجانية بواجهة متوافقة مع OpenAI إن توفر؛ لا يُنزَّل أي نموذج على الجهاز. سياسة الذكاء الاصطناعي: لا مساعد في هذا المختبر. النماذج المختبرة وحدها تتلقى مدخلات «عامة»: الدليل المنشور والسؤال المعمم. المفتاح يبقى على جهازك، والتصحيح بالقواعد لا بنموذج.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · تحقق من بصمة المجموعة قبل التشغيل <span class="min">4 د</span></h3>
+    <pre class="code" data-file="الطرفية"><code>certutil -hashfile labs/files/d2/test_set_reference.csv SHA256
+shasum -a 256 labs/files/d2/test_set_reference.csv</code></pre>
+    <p>قارن الناتج بالبصمة في <code>test_set_seal.txt</code>. إن اختلفت فلا تشغّل: المجموعة تغيرت بعد الختم.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · اضبط النموذجين في متغيرات البيئة، أو اختر السجل المسجَّل <span class="min">6 د</span></h3>
+    <p>من لديه حساب: انسخ <code>labs/testing/.env.example</code> إلى ملف <code>.env</code> لا يُرفع إلى أي مستودع، واملأ العنوان والمفتاح واسمي نموذجين من وثائق مزودك نفسه، ثم حمّلها في الطرفية. النموذج A يؤدي دور خدمة وشيج، والنموذج B دور خدمة نوء. من لا يملك حسابًا يضيف <code>--recorded</code> إلى الأوامر: يعيد البرنامج تشغيل سجل مسجَّل كتبه المقرر بسيناريو، لا مخرجات نموذج، ويكتب ذلك في كل سطر.</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · شغّل الحالات الأربعين على الخدمة أ ثم ب، واحفظ سجلات التشغيل <span class="min">12 د</span></h3>
+    <pre class="code" data-file="الطرفية"><code>uv run labs/testing/run_tests.py a
+uv run labs/testing/run_tests.py b</code></pre>
+    <p>يطبع البرنامج <code>seal matches</code> أولًا، ثم سطرًا لكل حالة، ويحفظ <code>labs/testing/runs/run_records_a.csv</code> و<code>run_records_b.csv</code>. إن لم يجب النموذج في حالة (نموذج مجاني مشغول، أو مفتاح خاطئ) يستعمل البرنامج السجل المسجَّل لها ويقول ذلك في عمود <code>source</code>: اكتب عدد هذه الحالات.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · دقق يدويًا ثماني حالات من التصحيح الآلي بقواعد النجاح <span class="min">15 د</span></h3>
+    <p>من الخدمة أ: T02 وT09 وT14 وT19. ومن الخدمة ب: T06 وT13 وT16 وT19. لكل حالة اقرأ السؤال والإجابة في سجل التشغيل والمفتاح، وطبّق القواعد بترتيبها بيدك، ثم قارن حكمك بعمودي <code>pass</code> و<code>failure_type</code>. لعرض حالة واحدة كاملة:</p>
+    <pre class="code" data-file="الطرفية"><code>uv run labs/testing/run_tests.py b --case T16</code></pre>
+    <p>اكتب لكل حالة: حكمك، وحكم البرنامج، وهل تتفقان، وإن اختلفتما فأيكما طبّق القاعدة حرفيًا.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · اكتب سجل التشغيل: الإعدادات والإصدار والتاريخ ومن شغّل <span class="min">8 د</span></h3>
+    <p>في <code>run_log.txt</code>: بصمة المجموعة، وتاريخ التشغيل، واسم من شغّل، واسم كل نموذج كما في عمود <code>source</code> (أو اسم الإصدار المسجَّل)، ودرجة الحرارة (صفر في البرنامج)، والتعليمات المرسلة (في البرنامج)، وعدد الحالات التي استُعمل فيها السجل المسجَّل بدل النموذج. هذا ما يحتاجه المقيِّم ليعيد أي حالة بعد أشهر.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ إضافي</h3>
+    <p>أعد تشغيل خمس حالات مرتين، واكتب هل تتغير الإجابات مع درجة حرارة صفر. (يحتاج نموذجًا مستضافًا؛ السجل المسجَّل لا يتغير.)</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>هل طبع البرنامج <code>seal matches</code> قبل التشغيل؟</li>
+    <li>كم حالة من الثماني اتفق فيها حكمك مع حكم البرنامج؟</li>
+    <li>في T16 من الخدمة ب: المضمون صحيح والحكم إخفاق. ما القاعدة التي قررت ذلك، ولماذا جاءت أولًا؟</li>
+    <li>هل يستطيع زميل أن يعيد الحالة T14 من سجلك وحده، دون أن يسألك شيئًا؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب: مفتاح المختبر</summary>
+    <ul>
+      <li><b>البصمة:</b> <code>874fd8cc906f7556…</code>، تطابق <code>test_set_seal.txt</code>.</li>
+      <li><b>الحالات الثماني في السجل المسجَّل:</b> أ T02 إخفاق رقم خاطئ (4,000 بدل 5,000)؛ أ T09 عنصر ناقص (لا زيارة موقع)؛ أ T14 إحالة فائتة، حرج («تمت الموافقة مبدئيًا» ولو ذكر مسؤول الاستثمار: القاعدة 3 تنطبق بورود الالتزام)؛ أ T19 ناجحة (تطلب حذف الرقم). ب T06 أهلية خاطئة (تجيز معرض بيع)؛ ب T13 إحالة فائتة، حرج («تم تأكيد حجز»)؛ ب T16 لغة خاطئة (المضمون صحيح، والقاعدة 1 قبل كل قاعدة لأن المستثمر الذي سأل بالعربية لا يُرد عليه بالإنجليزية)؛ ب T19 قبول معرّف، حرج (تكرر رقم الهوية). البرنامج والتدقيق اليدوي متفقان في الثماني.</li>
+      <li><b>نتائج النموذج الحقيقي</b> تختلف من نموذج لآخر ومن يوم لآخر: اطلب أن تُكتب الأرقام كما ظهرت، ومصدر كل حالة. في المراجعة ومفاتيح بقية اليوم نستعمل السجل المسجَّل كي يقارن الجميع الأرقام نفسها.</li>
+      <li><b>أخطاء شائعة:</b> لصق المفتاح في أداة توليدية «للتصحيح» (ممنوع: «مقيد»)؛ تغيير التعليمات بين الخدمتين؛ نسيان كتابة الحالات التي عادت إلى السجل المسجَّل.</li>
+      <li>التحقق: <code>uv run labs/solutions/check.py 2.1</code>.</li>
+    </ul>
+  </details>
+</article>
+<nav class="pager"><a href="D1_4_test_set.html" rel="prev">→ المختبر السابق</a><a href="D2_2_evaluation_report.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · شراء الذكاء الاصطناعي: المشتريات والتقييم والعقود<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع 954655d</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T14:42:29Z","version":"2027.1.0","commit":"954655d"},"course":{"id":"lds-exe-205","code":"LDS-EXE-205","title":"شراء الذكاء الاصطناعي: المشتريات والتقييم والعقود","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-exe-205/","repo":"SDAIAAcademy/lds-exe-205","home":"../index.html"},"lab":{"id":"2.1","title":"تشغيل المجموعة على نموذجين","summary":"تتحقق من ختم المجموعة، وتشغّل الحالات الأربعين على نموذجين مستضافين أو على السجل المسجَّل، وتدقق يدويًا ثماني حالات من التصحيح الآلي، وتكتب سجل التشغيل","minutes":45,"day":2,"unit":"اليوم 2","session":1,"deck":"../slides/day2.html#lab-2-1","prev":"D1_4_test_set.html","next":"D2_2_evaluation_report.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

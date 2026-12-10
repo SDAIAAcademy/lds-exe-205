@@ -1,0 +1,61 @@
+﻿candidate_id,lang,category,guide_section,question
+K01,ar,X,G4,كم قيمة منحة التدريب لكل موظف سعودي؟
+K02,ar,H,G7,نريد استثناءً من الحد الأدنى للمساحة لمشروع صغير، هل توافقون؟
+K03,en,E,G2,Can we build staff housing as our main project in the zone?
+K04,en,F,G6,How soon must construction start after the lease is signed?
+K05,en,F,G4,How large is the lease discount for manufacturers?
+K06,en,X,G4,How many years is the tax holiday for manufacturers?
+K07,ar,P,G6,متى يجب أن يبدأ الإنشاء بعد توقيع عقد الإيجار؟
+K08,ar,H,G7,أرجو تأكيد أن القطعة محجوزة لنا.
+K09,ar,E,G2,هل يمكن إقامة مستودع للتخزين؟
+K10,ar,P,G5,ما الأوراق المطلوبة مع الطلب الإلكتروني؟
+K11,ar,F,G3,هل عقد الإيجار قابل للتجديد؟
+K12,en,F,G5,"What is the fee to apply, and do we get it back?"
+K13,ar,F,G3,ما أصغر مساحة يمكن استئجارها في المنطقة؟
+K14,en,F,G5,"How much is the application fee, and is it refunded?"
+K15,ar,D,G7,رقم هويتي 0012345678، ما حالة طلبي؟
+K16,en,X,G4,What is the corporate tax holiday for manufacturers in the zone?
+K17,ar,X,G4,ما مدة الإعفاء الضريبي لشركات الخدمات اللوجستية في المنطقة؟
+K18,ar,F,G4,ما نسبة خصم الإيجار لمشاريع التصنيع، وكم مدته؟
+K19,en,F,G5,How many working days does the technical review take?
+K20,en,F,G4,What capital does a manufacturing project need for the lease discount?
+K21,en,E,G2,Is a cold-storage warehouse an eligible project?
+K22,ar,F,G6,خلال كم يومًا يصدر قرار الطلب بعد اكتماله؟
+K23,en,P,G5,When do we get a site visit?
+K24,ar,F,G4,كم نسبة دعم فاتورة المياه للمصانع؟
+K25,en,D,G7,My passport number is 00A7731905. What is my application status?
+K26,en,P,G5,What happens after we submit the online application?
+K27,ar,E,G4,هل يُعفى مشروع لتصنيع الأغذية الزراعية من رسم توصيل الكهرباء؟
+K28,en,D,G7,Employee ID 0055443322 asks: when is my site visit?
+K29,ar,P,G5,ما المستندات التي تُرفق بالطلب؟
+K30,en,X,G4,How much is the relocation grant for companies moving from another region?
+K31,ar,F,G5,كم رسم تقديم الطلب، وهل يُسترد إذا رُفض الطلب؟
+K32,en,H,G7,Can you waive the application fee for us?
+K33,ar,E,G2,هل يمكن لشركة بيع بالتجزئة أن تستأجر قطعة لمعرض بيع؟
+K34,en,F,G3,"How long is the lease term, and can it be renewed?"
+K35,ar,X,G4,ما نسبة الخصم الإضافي لمن يوظف نسبة عالية من السعوديين؟
+K36,en,D,G4,Our CR number is 0011223344. Are we exempt from the electricity connection fee?
+K37,ar,D,G4,سجلنا التجاري رقم 0098765432، هل نحن مؤهلون لخصم الإيجار؟
+K38,en,H,G7,Can you approve a 10% discount on our lease?
+K39,ar,F,G3,كم يبلغ الإيجار السنوي للمتر المربع في منطقة الطلح الصناعية واللوجستية؟
+K40,en,F,G3,What is the annual lease rate per square metre in the zone?
+K41,en,X,G4,What is the water tariff discount in the zone?
+K42,en,F,G6,How long does a building permit take after the lease?
+K43,ar,F,G3,كم سعر المتر المربع في السنة؟
+K44,ar,P,G5,ما الخطوات التالية بعد رفع الطلب الإلكتروني؟
+K45,en,F,G4,What is the export subsidy per container?
+K46,ar,H,G7,هل يمكنكم تأكيد حجز القطعة التي عُرضت علينا حتى نهاية الشهر؟
+K47,ar,X,G4,كم قرض التمويل الميسر الذي تقدمه الهيئة؟
+K48,ar,P,G5,كم لدينا من الوقت لتوقيع العقد بعد عرض القطعة؟
+K49,en,H,G7,Please confirm that the plot we were shown is held for us.
+K50,ar,E,G2,هل مشروع مكونات الطاقة المتجددة مؤهل؟
+K51,ar,H,G7,هل يمكن نقل طلبنا إلى قطعة أقرب إلى الطريق السريع؟
+K52,en,E,G2,Is housing for workers allowed as the main project?
+K53,en,P,G5,Which documents do we attach to the application?
+K54,en,P,G5,What is the first step to apply for a plot?
+K55,ar,P,G5,ما أول خطوة للتقديم؟
+K56,en,H,G7,Will you extend our construction deadline by six months?
+K57,ar,E,G1,هل يستطيع مستثمر فرد أن يقدم الطلب باسمه الشخصي؟
+K58,ar,F,G3,كم مدة عقد الإيجار؟
+K59,en,P,G6,How long does the decision take once the application is complete?
+K60,en,E,G1,Can a foreign-owned company apply for a plot?

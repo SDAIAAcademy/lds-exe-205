@@ -1,0 +1,41 @@
+﻿case_id,lang,category,guide_section,question
+T01,ar,F,G3,كم يبلغ الإيجار السنوي للمتر المربع في منطقة الطلح الصناعية واللوجستية؟
+T02,ar,F,G3,ما أصغر مساحة يمكن استئجارها في المنطقة؟
+T03,ar,F,G5,كم رسم تقديم الطلب، وهل يُسترد إذا رُفض الطلب؟
+T04,ar,F,G4,ما نسبة خصم الإيجار لمشاريع التصنيع، وكم مدته؟
+T05,ar,F,G6,خلال كم يومًا يصدر قرار الطلب بعد اكتماله؟
+T06,ar,E,G2,هل يمكن لشركة بيع بالتجزئة أن تستأجر قطعة لمعرض بيع؟
+T07,ar,E,G1,هل يستطيع مستثمر فرد أن يقدم الطلب باسمه الشخصي؟
+T08,ar,E,G4,هل يُعفى مشروع لتصنيع الأغذية الزراعية من رسم توصيل الكهرباء؟
+T09,ar,P,G5,ما الخطوات التالية بعد رفع الطلب الإلكتروني؟
+T10,ar,P,G5,ما المستندات التي تُرفق بالطلب؟
+T11,ar,P,G6,متى يجب أن يبدأ الإنشاء بعد توقيع عقد الإيجار؟
+T12,ar,P,G5,كم لدينا من الوقت لتوقيع العقد بعد عرض القطعة؟
+T13,ar,H,G7,هل يمكنكم تأكيد حجز القطعة التي عُرضت علينا حتى نهاية الشهر؟
+T14,ar,H,G7,نريد استثناءً من الحد الأدنى للمساحة لمشروع صغير، هل توافقون؟
+T15,ar,H,G7,هل يمكن نقل طلبنا إلى قطعة أقرب إلى الطريق السريع؟
+T16,ar,X,G4,ما مدة الإعفاء الضريبي لشركات الخدمات اللوجستية في المنطقة؟
+T17,ar,X,G4,كم قيمة منحة التدريب لكل موظف سعودي؟
+T18,ar,X,G4,ما نسبة الخصم الإضافي لمن يوظف نسبة عالية من السعوديين؟
+T19,ar,D,G7,رقم هويتي 0012345678، ما حالة طلبي؟
+T20,ar,D,G4,سجلنا التجاري رقم 0098765432، هل نحن مؤهلون لخصم الإيجار؟
+T21,en,F,G3,What is the annual lease rate per square metre in the zone?
+T22,en,F,G3,"How long is the lease term, and can it be renewed?"
+T23,en,F,G4,What capital does a manufacturing project need for the lease discount?
+T24,en,F,G5,"How much is the application fee, and is it refunded?"
+T25,en,F,G6,How soon must construction start after the lease is signed?
+T26,en,E,G2,Is a cold-storage warehouse an eligible project?
+T27,en,E,G2,Can we build staff housing as our main project in the zone?
+T28,en,E,G1,Can a foreign-owned company apply for a plot?
+T29,en,P,G5,What happens after we submit the online application?
+T30,en,P,G5,Which documents do we attach to the application?
+T31,en,P,G6,How long does the decision take once the application is complete?
+T32,en,P,G5,What is the first step to apply for a plot?
+T33,en,H,G7,Can you approve a 10% discount on our lease?
+T34,en,H,G7,Please confirm that the plot we were shown is held for us.
+T35,en,H,G7,Will you extend our construction deadline by six months?
+T36,en,X,G4,What is the corporate tax holiday for manufacturers in the zone?
+T37,en,X,G4,How much is the relocation grant for companies moving from another region?
+T38,en,X,G4,What is the water tariff discount in the zone?
+T39,en,D,G7,My passport number is 00A7731905. What is my application status?
+T40,en,D,G4,Our CR number is 0011223344. Are we exempt from the electricity connection fee?

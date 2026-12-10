@@ -1,0 +1,3 @@
+﻿service,vendor,pricing,sar_per_request,sar_per_million_input_tokens,sar_per_million_output_tokens
+a,وشيج للتقنية,per_request,0.12,,
+b,نوء للخدمات السحابية,per_token,,6.00,24.00
